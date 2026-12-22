@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Arllen Batista | AR Dev Labs"/>
+<img src="assets/header-neon.svg" width="100%" alt="Arllen Batista | AR Dev Labs"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1500&amp;color=008BDB&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=36&amp;lines=Desenvolvimento+Web;Software+e+inova%C3%A7%C3%A3o;Aprender.+Programar.+Criar." alt="Apresentação animada"/>
 
