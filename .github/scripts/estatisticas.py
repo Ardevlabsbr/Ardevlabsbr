@@ -66,6 +66,13 @@ stars = sum(r["stargazerCount"] for r in nodes)
 days = sorted((d for w in calendar["weeks"] for d in w["contributionDays"]), key=lambda d: d["date"])
 recent = days[-30:]
 counts = [d["contributionCount"] for d in recent]
+# O dia atual pode permanecer zerado até a primeira contribuição.
+completed = days[:-1] if days and days[-1]["contributionCount"] == 0 else days
+streak = 0
+for day in reversed(completed):
+    if day["contributionCount"] == 0:
+        break
+    streak += 1
 max_count = max([1] + counts)
 width, height = 640, 310
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img">',
@@ -75,7 +82,7 @@ parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{heig
          '<rect x=".5" y=".5" width="639" height="309" rx="12" fill="none" stroke="#25364d"/>',
          '<g font-family="system-ui,Arial,sans-serif">',
          '<text x="24" y="36" font-size="19" font-weight="600" fill="#e8f2fc">Atividade no GitHub</text>',
-         '<text x="616" y="35" font-size="12" text-anchor="end" fill="#92a7bf">Últimos 12 meses</text>']
+         '<text x="616" y="35" font-size="12" text-anchor="end" fill="#92a7bf">Contribuições e commits · 12 meses</text>']
 cards = [
     ("Contribuições", calendar["totalContributions"]),
     ("Commits", collection["totalCommitContributions"]),
@@ -90,8 +97,8 @@ for i, (label, value) in enumerate(cards):
     parts.append(f'<text x="{center}" y="116" text-anchor="middle" font-size="15" fill="#b8c5d9">{html.escape(label)}</text>')
 parts.extend([
     '<path d="M24 145H616" stroke="#26374b"/>',
-    '<text x="24" y="174" font-size="16" font-weight="600" fill="#e8f2fc">Contribuições nos últimos 30 dias</text>',
-    '<text x="616" y="174" font-size="14" text-anchor="end" fill="#00d9ff">' + str(sum(counts)) + ' no período</text>',
+    '<text x="24" y="174" font-size="16" font-weight="600" fill="#e8f2fc">Contribuições — 30 dias</text>',
+    '<text x="616" y="174" font-size="14" text-anchor="end" fill="#00d9ff">' + str(sum(counts)) + ' no período · sequência ' + str(streak) + 'd</text>',
     '<path d="M24 267H616M24 225H616M24 183H616" stroke="#233349" stroke-dasharray="3 4"/>'
 ])
 if recent:
