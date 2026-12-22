@@ -50,11 +50,11 @@ Conhecimentos básicos em constante aprimoramento.
 ## Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ardevlabsbr/Ardevlabsbr/output/atividade.svg" width="100%" alt="Estatísticas reais: contribuições, commits, projetos, estrelas e atividade recente"/>
+  <img src="https://raw.githubusercontent.com/Ardevlabsbr/Ardevlabsbr/output/atividade.svg" width="100%" alt="Contribuições e commits nos últimos 12 meses e atividade dos últimos 14 dias"/>
 </div>
 
 [Meus repositórios](https://github.com/Ardevlabsbr?tab=repositories) · [Conquistas do GitHub](https://github.com/Ardevlabsbr?tab=achievements)
 
-<img src="assets/footer.svg" width="100%" alt="AR Dev Labs"/>
+<img src="assets/footer-neon.svg" width="100%" alt="Arllen Batista | AR Dev Labs | @Ardevlabsbr"/>
 
 <!-- Ícones adaptados de https://github.com/tandpfun/skill-icons (MIT). Ver assets/skill-icons-LICENSE.txt. -->
