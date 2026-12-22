@@ -22,7 +22,7 @@ const arllen = {
 ```
 
 <p align="center">
-  <img width="520" src="assets/ardevlabs-studio.gif" alt="Estúdio 3D da AR Dev Labs: montagem da estação de programação, iluminação azul neon e aproximação da logo original"/>
+  <img width="520" src="assets/ardevlabs-studio.gif" alt="Desenvolvedor AR Dev Labs em estação de programação animada, com luzes neon, ventoinhas e digitação de código, sobre fundo transparente"/>
 </p>
 
 ## Tecnologias e ferramentas
