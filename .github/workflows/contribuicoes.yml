@@ -1,4 +1,4 @@
-name: Atualizar contribuições
+name: Atualizar estatísticas
 on:
   schedule:
     - cron: '25 6 * * *'
@@ -7,12 +7,11 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/contribuicoes.yml'
-      - '.github/3d-settings.json'
-      - 'README.md'
+      - '.github/scripts/estatisticas.py'
 permissions:
   contents: write
 concurrency:
-  group: profile-contributions
+  group: profile-statistics
   cancel-in-progress: false
 jobs:
   generate:
@@ -20,24 +19,12 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
-      - name: Gerar cobrinha azul neon
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: Ardevlabsbr
-          outputs: |
-            generated/snake.svg?palette=github-dark&color_snake=#00D9FF&color_dots=#161B22,#153B63,#0053A6,#007BFF,#00D9FF
-      - name: Gerar contribuições em 3D
-        uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Gerar estatísticas e gráfico de atividade
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: Ardevlabsbr
-          SETTING_JSON: .github/3d-settings.json
-      - name: Reunir imagens
-        run: |
-          test -s generated/snake.svg
-          test -s profile-3d-contrib/profile-blue.svg
-          cp profile-3d-contrib/profile-blue.svg generated/profile-blue.svg
-      - name: Publicar imagens
+          PROFILE_USERNAME: Ardevlabsbr
+        run: python3 .github/scripts/estatisticas.py
+      - name: Publicar imagem
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
