@@ -31,19 +31,19 @@ Conhecimentos básicos em constante aprimoramento.
 
 **Front-end**
 
-<img src="assets/frontend.svg" width="595" alt="HTML, CSS, JavaScript, TypeScript, React, Bootstrap e Tailwind CSS"/>
+<img src="assets/frontend-animated.gif" width="620" alt="HTML, CSS, JavaScript, TypeScript, React, Bootstrap e Tailwind CSS"/>
 
 **Back-end e programação**
 
-<img src="assets/backend.svg" width="595" alt="Python, Node.js, Java, PHP, C, C++ e C#"/>
+<img src="assets/backend-animated.gif" width="620" alt="Python, Node.js, Java, PHP, C, C++ e C#"/>
 
 **Bancos de dados**
 
-<img src="assets/databases.svg" width="595" alt="MySQL, SQLite, PostgreSQL e MongoDB"/>
+<img src="assets/databases-animated.gif" width="620" alt="MySQL, SQLite, PostgreSQL e MongoDB"/>
 
 **Ferramentas**
 
-<img src="assets/tools.svg" width="595" alt="Git, GitHub e VS Code"/>
+<img src="assets/tools-animated.gif" width="620" alt="Git, GitHub e VS Code"/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
