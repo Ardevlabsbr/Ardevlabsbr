@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="348" viewBox="0 0 640 348" role="img" aria-labelledby="t d">
+<title id="t">Estatísticas reais do GitHub</title>
+<desc id="d">Contribuições e commits nos últimos 12 meses, com gráfico de atividade dos últimos 14 dias.</desc>
+<defs>
+          <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#060d15"/><stop offset=".56" stop-color="#0b1722"/><stop offset="1" stop-color="#07111d"/></linearGradient>
+          <linearGradient id="card" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101f2c"/><stop offset="1" stop-color="#0a1421"/></linearGradient>
+          <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#0ba8dc"/><stop offset=".50" stop-color="#25485a"/><stop offset="1" stop-color="#0869b3"/></linearGradient>
+          <linearGradient id="bar" x1="0" x2="0" y1="1" y2="0"><stop stop-color="#0878e8"/><stop offset="1" stop-color="#38eeff"/></linearGradient>
+          <radialGradient id="halo"><stop stop-color="#08beff" stop-opacity=".13"/><stop offset="1" stop-color="#08beff" stop-opacity="0"/></radialGradient>
+          <filter id="glow"><feGaussianBlur stdDeviation="2.1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+<rect x=".5" y=".5" width="639" height="347" rx="16" fill="url(#bg)" stroke="url(#edge)" stroke-width="1"/>
+<ellipse cx="605" cy="20" rx="180" ry="100" fill="url(#halo)"/>
+<g stroke="#137ca2" stroke-opacity=".32" fill="none"><path d="M495 14H546L564 31H610"/><path d="M534 14H574L592 31"/><circle cx="610" cy="31" r="2" fill="#27dcff"/></g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="23" y="35" fill="#b8d6e8" font-size="16" font-weight="600">Últimos 12 meses</text>
+<rect x="20" y="52" width="294" height="106" rx="12" fill="url(#card)" stroke="#244055"/>
+<rect x="21" y="64" width="3" height="82" rx="1.5" fill="url(#bar)" opacity=".85"/>
+<text x="37" y="81" font-size="16" font-weight="600" fill="#b8cddb">Contribuições</text>
+<text x="37" y="130" font-size="40" font-weight="700" fill="#e7f7ff">32</text>
+<circle cx="271" cy="110" r="26" fill="#0b293a" stroke="#1a5878" stroke-width="1.1"/>
+<g transform="translate(271 110)"><path d="M-16 3H-10L-5 -6L1 9L7 -1H16" fill="none" stroke="#36e0ff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="326" y="52" width="294" height="106" rx="12" fill="url(#card)" stroke="#244055"/>
+<rect x="327" y="64" width="3" height="82" rx="1.5" fill="url(#bar)" opacity=".85"/>
+<text x="343" y="81" font-size="16" font-weight="600" fill="#b8cddb">Commits</text>
+<text x="343" y="130" font-size="40" font-weight="700" fill="#e7f7ff">30</text>
+<circle cx="577" cy="110" r="26" fill="#0b293a" stroke="#1a5878" stroke-width="1.1"/>
+<g transform="translate(577 110)"><path d="M-17 0H-6M6 0H17" stroke="#36e0ff" stroke-width="2.4" stroke-linecap="round"/><circle r="5.5" fill="none" stroke="#36e0ff" stroke-width="2.4"/></g>
+<rect x="20" y="174" width="600" height="155" rx="12" fill="url(#card)" stroke="#244055"/>
+<text x="37" y="201" font-size="16" font-weight="700" fill="#e7f7ff">Atividade recente</text>
+<text x="603" y="201" font-size="13" font-weight="600" text-anchor="end" fill="#50ddff">32 contribuições</text>
+<text x="37" y="220" font-size="12" fill="#95acc0">Últimos 14 dias</text>
+<text x="603" y="220" font-size="12" fill="#95acc0" text-anchor="end">2 dias ativos</text>
+<path d="M37 242H603M37 270H603M37 297H603" stroke="#253c4e" stroke-opacity=".75" stroke-dasharray="3 4"/>
+<rect x="47.21" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-13: 0</title></rect>
+<rect x="87.64" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-14: 0</title></rect>
+<rect x="128.07" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-15: 0</title></rect>
+<rect x="168.50" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-16: 0</title></rect>
+<rect x="208.93" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-17: 0</title></rect>
+<rect x="249.36" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-18: 0</title></rect>
+<rect x="289.79" y="295.23" width="20" height="1.77" rx="0.89" fill="url(#bar)"><title>2026-12-19: 1</title></rect>
+<rect x="330.21" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-20: 0</title></rect>
+<rect x="370.64" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-21: 0</title></rect>
+<rect x="411.07" y="242.00" width="20" height="55.00" rx="3.00" fill="url(#bar)"><title>2026-12-22: 31</title></rect>
+<circle cx="421.07" cy="242.00" r="2.5" fill="#b3fbff" filter="url(#glow)"/>
+<rect x="451.50" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-23: 0</title></rect>
+<rect x="491.93" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-24: 0</title></rect>
+<rect x="532.36" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-25: 0</title></rect>
+<rect x="572.79" y="295.00" width="20" height="2.00" rx="1.00" fill="#2a4052"><title>2026-12-26: 0</title></rect>
+<text x="37" y="315" font-size="12" fill="#95acc0">13/12</text>
+<text x="603" y="315" font-size="12" fill="#95acc0" text-anchor="end">26/12</text>
+</g></svg>
